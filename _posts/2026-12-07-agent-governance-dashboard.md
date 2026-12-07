@@ -11,7 +11,7 @@ image:
 
 # Agent Governance Dashboard
 
-**A free, read-only report for Microsoft Agent 365 | Release v0.1.0 | 7 December 2026**
+**A free, read-only report for Microsoft Agent 365 — Release v0.1.0 — 7 December 2026**
 
 ## Why it exists
 
